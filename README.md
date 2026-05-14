@@ -7,6 +7,7 @@
   * annotate it with https://github.com/MIT-LCP/croissant-baker
   * Publish to e.g. HuggingFace
 
+requirements.txt is pip-freezing the environment; using Python 3.13
 
 # Context
 
