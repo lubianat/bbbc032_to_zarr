@@ -39,6 +39,7 @@ scipy==1.17.1
 six==1.17.0
 tifffile==2026.5.2
 toolz==1.1.0
+tqdm==4.67.3
 typing-extensions==4.15.0
 urllib3==2.7.0
 wrapt==2.1.2
